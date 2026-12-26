@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiln | Websites for Small Businesses in Lebanon</title>
+  <meta name="description" content="Fast, mobile-friendly websites in English and Arabic for restaurants, cafés, gyms, salons and shops in Lebanon. Chat on WhatsApp for a free quote.">
+  <meta property="og:title" content="Kiln | Web Design by Joseph Yammine">
+  <meta property="og:description" content="Fast, mobile-friendly websites in English and Arabic for small businesses in Lebanon.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Kiln, home">
+        <span class="wordmark" lang="en" dir="ltr"><span class="wm-k">K</span><span class="wm-rest">iln</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
+        <a class="btn btn-small btn-primary wa-link" href="#" target="_blank" rel="noopener" data-i18n="cta.short">WhatsApp me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Web design for small businesses in Lebanon</p>
+          <h1 data-i18n="hero.title">Social media makes you seen. <span class="hl">A website makes you remembered.</span></h1>
+          <p class="lead" data-i18n="hero.lead">I build fast, mobile-friendly websites for restaurants, cafés, gyms, salons and shops, in English and Arabic, so people find you on Google and reach you in one tap.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary wa-link" href="#" target="_blank" rel="noopener">
+              <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              <span data-i18n="cta.chat">Chat on WhatsApp</span>
+            </a>
+            <a class="btn btn-ghost" href="#work" data-i18n="cta.services">See my work</a>
+          </div>
+          <ul class="hero-badges">
+            <li class="badge-secure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 0 1 6 0v3H9Zm3 3.5a1.75 1.75 0 0 1 1 3.19V18.5h-2v-1.81a1.75 1.75 0 0 1 1-3.19Z"/></svg><span data-i18n="badge.secure">Secure by default</span></li>
+            <li data-i18n="badge.mobile">Mobile-first</li>
+            <li data-i18n="badge.lang">English &amp; Arabic</li>
+            <li data-i18n="badge.wa">WhatsApp built in</li>
+            <li data-i18n="badge.google">Found on Google</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="device device-laptop">
+            <div class="device-bar"><span></span><span></span><span></span></div>
+            <div class="mock mock-cafe">
+              <div class="mock-nav"></div>
+              <div class="mock-hero">
+                <div class="mock-line w60 light"></div>
+                <div class="mock-line w40 light"></div>
+                <div class="mock-pill"></div>
+              </div>
+              <div class="mock-cards"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="device device-phone">
+            <div class="mock mock-phone">
+              <div class="mock-line w70"></div>
+              <div class="mock-img"></div>
+              <div class="mock-line w90"></div>
+              <div class="mock-line w50"></div>
+              <div class="mock-wa"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY A WEBSITE -->
+    <section class="why">
+      <div class="container">
+        <h2 class="section-title" data-i18n="why.title">Already on Instagram? A website still matters.</h2>
+        <div class="why-grid">
+          <div class="why-item">
+            <span class="why-num">01</span>
+            <h3 data-i18n="why.1.t">Show up on Google</h3>
+            <p data-i18n="why.1.d">When someone searches "best café near me", Google shows websites and map listings, not Instagram posts.</p>
+          </div>
+          <div class="why-item">
+            <span class="why-num">02</span>
+            <h3 data-i18n="why.2.t">Answer questions instantly</h3>
+            <p data-i18n="why.2.d">Your menu, prices, hours and location in one place, instead of buried in old posts and DMs.</p>
+          </div>
+          <div class="why-item">
+            <span class="why-num">03</span>
+            <h3 data-i18n="why.3.t">Own your online presence</h3>
+            <p data-i18n="why.3.d">Accounts can be hacked or algorithms can change. Your website stays yours and keeps working.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+        <h2 class="section-title" data-i18n="services.title">Everything your business needs online</h2>
+        <div class="services-grid">
+          <article class="card">
+            <div class="card-icon">🖥️</div>
+            <h3 data-i18n="s1.t">Business website</h3>
+            <p data-i18n="s1.d">A clean, fast site with your services, menu or products, photos, hours and location.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3 data-i18n="s2.t">English &amp; Arabic</h3>
+            <p data-i18n="s2.d">Bilingual sites with a proper right-to-left Arabic layout, not just translated text.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💬</div>
+            <h3 data-i18n="s3.t">WhatsApp &amp; booking</h3>
+            <p data-i18n="s3.d">One-tap WhatsApp chat, click-to-call, and simple booking or order requests.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📍</div>
+            <h3 data-i18n="s4.t">Google Business Profile</h3>
+            <p data-i18n="s4.d">I set up or fix your Google Maps listing so nearby customers can find you.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔎</div>
+            <h3 data-i18n="s5.t">Search basics (SEO)</h3>
+            <p data-i18n="s5.d">Page titles, descriptions and local keywords so you appear in searches like "gym in Jounieh".</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛡️</div>
+            <h3 data-i18n="s6.t">Monthly care plan</h3>
+            <p data-i18n="s6.d">Updates to your prices and hours, backups, security checks and monitoring, so your site never goes down unnoticed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work">
+      <div class="container">
+        <p class="eyebrow" data-i18n="work.eyebrow">Work</p>
+        <h2 class="section-title" data-i18n="work.title">Sample sites</h2>
+        <p class="section-lead" data-i18n="work.lead">Demo websites for four kinds of local business, to show what yours could look like.</p>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-thumb thumb-food"><span>☕</span></div>
+            <div class="work-body">
+              <h3 data-i18n="w1.t">Restaurant &amp; café</h3>
+              <p data-i18n="w1.d">Menu, photos, opening hours, location and WhatsApp orders.</p>
+              <span class="tag" data-i18n="tag.soon">Demo coming soon</span>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumb thumb-gym"><span>🏋️</span></div>
+            <div class="work-body">
+              <h3 data-i18n="w2.t">Gym &amp; fitness</h3>
+              <p data-i18n="w2.d">Classes, membership plans, trainers and a free-trial request.</p>
+              <span class="tag" data-i18n="tag.soon">Demo coming soon</span>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumb thumb-shop"><span>🛍️</span></div>
+            <div class="work-body">
+              <h3 data-i18n="w3.t">Shop &amp; retail</h3>
+              <p data-i18n="w3.d">Product catalog, prices, store location and WhatsApp ordering.</p>
+              <span class="tag" data-i18n="tag.soon">Demo coming soon</span>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumb thumb-salon"><span>💇</span></div>
+            <div class="work-body">
+              <h3 data-i18n="w4.t">Salon &amp; beauty</h3>
+              <p data-i18n="w4.d">Services and prices, gallery, team and appointment requests.</p>
+              <span class="tag" data-i18n="tag.soon">Demo coming soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="container">
+        <p class="eyebrow" data-i18n="process.eyebrow">Process</p>
+        <h2 class="section-title" data-i18n="process.title">Simple from start to launch</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3 data-i18n="p1.t">Free chat</h3>
+            <p data-i18n="p1.d">Tell me about your business and what you need. No commitment.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3 data-i18n="p2.t">Design preview</h3>
+            <p data-i18n="p2.d">You see a preview of your homepage before we go further.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3 data-i18n="p3.t">Build &amp; review</h3>
+            <p data-i18n="p3.d">I build the full site and adjust it with your feedback.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3 data-i18n="p4.t">Launch &amp; support</h3>
+            <p data-i18n="p4.d">Your site goes live on your own domain, and I stay available for updates.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-mark" aria-hidden="true"><span class="wordmark wordmark-big" dir="ltr"><span class="wm-k">K</span><span class="wm-rest">iln</span></span></div>
+        <div>
+          <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+          <h2 class="section-title" data-i18n="about.title">Hi, I'm Joseph.</h2>
+          <p data-i18n="about.p1">I'm a Computer Science student at Notre Dame University – Louaize (NDU), with a minor in Artificial Intelligence and a focus on cybersecurity.</p>
+          <p data-i18n="about.p2">I build websites for local businesses because many great places in Lebanon are hard to find online. My security background means every site I make is built with care: secure connections (HTTPS), regular backups and no unnecessary plugins.</p>
+          <p class="about-why" data-i18n="about.p3"><strong>Why Kiln?</strong> A kiln is an oven that turns raw clay into something solid and lasting. That's what I do for your business online.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container contact-box">
+        <h2 data-i18n="contact.title">Tell me about your business</h2>
+        <p data-i18n="contact.lead">Every business is different, so prices depend on what you need. Send me a message for a free quote.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-large wa-link" href="#" target="_blank" rel="noopener">
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            <span data-i18n="cta.chat">Chat on WhatsApp</span>
+          </a>
+          <a class="btn btn-light btn-large" href="mailto:josephyammine.web@gmail.com" data-i18n="cta.email">Send an email</a>
+        </div>
+        <ul class="contact-details">
+          <li><span data-i18n="contact.wa">WhatsApp</span>: <a class="wa-link" href="#" target="_blank" rel="noopener" dir="ltr">+961 71 626 646</a></li>
+          <li><span data-i18n="contact.email">Email</span>: <a href="mailto:josephyammine.web@gmail.com" dir="ltr">josephyammine.web@gmail.com</a></li>
+          <li><span data-i18n="contact.area">Based in</span>: <span data-i18n="contact.place">Matn, Lebanon</span></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> <span data-i18n="brand.plain">Kiln, web design by Joseph Yammine</span></p>
+      <p><a href="https://github.com/josephyammine" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/joseph-yammine-257b5138b/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button (mobile) -->
+  <a class="wa-float wa-link" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
