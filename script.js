@@ -80,7 +80,7 @@ const translations = {
     "contact.place": "Matn, Lebanon",
     "wa.message": "Hi Joseph, I'm interested in a website for my business.",
     "toggle.label": "العربية",
-    "page.title": "Kiln | Websites for Small Businesses in Lebanon"
+    "page.title": "Kiln | Web Design for Small Businesses in Lebanon"
   },
 
   ar: {

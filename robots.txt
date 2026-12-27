@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiln.josephyammine-web.workers.dev/sitemap.xml
